@@ -1,0 +1,22 @@
+# EMA hackathon data and anything produced from it.
+# The hackathon terms forbid disclosing it, so none of this is ever committed.
+data/
+results/
+outputs/
+*.csv
+*.xlsx
+*.zip
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
