@@ -1,0 +1,27 @@
+[project]
+name = "ema-algo-hack"
+version = "0.1.0"
+description = "Bidding algorithm for the EMA BESS Bidding Algorithm Hackathon"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+# The code runs straight from this folder, so there is nothing to build or install.
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
